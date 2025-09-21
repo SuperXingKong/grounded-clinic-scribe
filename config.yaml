@@ -1,0 +1,9 @@
+openai_api_key: "YOUR_OPENAI_API_KEY"
+openai_model: "gpt-3.5-turbo"
+input_path: "data"
+output_path: "output"
+require_auth: false
+auth_token: ""
+patient_consent: true
+audit_log_path: "logs/audit.log"
+role: "clinician"

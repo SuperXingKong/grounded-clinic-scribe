@@ -1,0 +1,62 @@
+[
+  {
+    "speaker": "Doctor",
+    "t0": 0,
+    "t1": 5,
+    "text": "Good morning, I'm Dr. Alice from Sunrise Clinic. Can I have your name and date of birth?"
+  },
+  {
+    "speaker": "Patient",
+    "t0": 5,
+    "t1": 8,
+    "text": "Hello, my name is John Doe and my birthday is 01/01/1970."
+  },
+  {
+    "speaker": "Doctor",
+    "t0": 8,
+    "t1": 15,
+    "text": "Nice to meet you John. What brings you in today?"
+  },
+  {
+    "speaker": "Patient",
+    "t0": 15,
+    "t1": 25,
+    "text": "I've had a fever and cough for the last 3 days and it's not getting better."
+  },
+  {
+    "speaker": "Doctor",
+    "t0": 25,
+    "t1": 35,
+    "text": "It sounds like you might have the flu. I'll do an exam. Your blood pressure and temperature are a bit high, but that's expected."
+  },
+  {
+    "speaker": "Doctor",
+    "t0": 35,
+    "t1": 45,
+    "text": "I recommend you get plenty of rest and stay hydrated. I'll prescribe you Tamiflu to help with the symptoms."
+  },
+  {
+    "speaker": "Patient",
+    "t0": 45,
+    "t1": 50,
+    "text": "Thank you, doctor."
+  },
+  {
+    "speaker": "Doctor",
+    "t0": 50,
+    "t1": 55,
+    "text": "We will follow up in a week. Can I confirm your phone number is 123-456-7890?"
+  },
+  {
+    "speaker": "Patient",
+    "t0": 55,
+    "t1": 58,
+    "text": "Yes, that's correct. My address is 500 Main St, Springfield."
+  },
+  {
+    "speaker": "Doctor",
+    "t0": 58,
+    "t1": 60,
+    "text": "Great. Take care, John."
+  }
+]

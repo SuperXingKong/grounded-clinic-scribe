@@ -1,0 +1,17 @@
+Libraries/Models/Data and Licenses
+
+- openai (Python SDK) — MIT License
+  Source: https://github.com/openai/openai-python
+  Purpose: Optional remote LLM summarization. Fallback path avoids dependency.
+
+- PyYAML — MIT License
+  Source: https://pyyaml.org/
+  Purpose: Configuration parsing.
+
+- Python Standard Library — PSF License
+  Source: https://docs.python.org/3/license.html
+  Purpose: I/O, json, time, re, etc.
+
+- Synthetic Data (consult_1.json, consult_2.json, phi_fuzzer.csv) — Created for this prototype; no external proprietary data used. Assumed unrestricted for demo purposes.
+
+

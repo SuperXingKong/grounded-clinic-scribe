@@ -1,0 +1,50 @@
+[
+  {
+    "speaker": "Doctor",
+    "t0": 0,
+    "t1": 3,
+    "text": "Hello, I'm Dr. Bob. Could you tell me your name and birth date please?"
+  },
+  {
+    "speaker": "Patient",
+    "t0": 3,
+    "t1": 6,
+    "text": "Hi, I'm Jane Smith, born 1985-12-31."
+  },
+  {
+    "speaker": "Doctor",
+    "t0": 6,
+    "t1": 12,
+    "text": "Nice to meet you, Jane. So, what brings you in?"
+  },
+  {
+    "speaker": "Patient",
+    "t0": 12,
+    "t1": 20,
+    "text": "I hurt my lower back lifting a heavy box last week. I have had back pain since then."
+  },
+  {
+    "speaker": "Doctor",
+    "t0": 20,
+    "t1": 30,
+    "text": "It sounds like a muscle strain. Luckily, it doesn't seem like a serious spine injury."
+  },
+  {
+    "speaker": "Doctor",
+    "t0": 30,
+    "t1": 35,
+    "text": "I recommend you take ibuprofen for a few days and avoid heavy lifting. Also, try applying heat to your back."
+  },
+  {
+    "speaker": "Patient",
+    "t0": 35,
+    "t1": 37,
+    "text": "Okay, thank you."
+  },
+  {
+    "speaker": "Doctor",
+    "t0": 37,
+    "t1": 40,
+    "text": "You're welcome. If the pain doesn't improve in a week, call our clinic to schedule a follow-up."
+  }
+]
